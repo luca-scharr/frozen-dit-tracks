@@ -47,6 +47,7 @@ figure { margin: 0; }
 video { width: 100%; height: auto; display: block; border-radius: 6px; background: #000; aspect-ratio: 1 / 1; }
 figcaption { font-size: 0.86rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
 figcaption b { color: var(--text); font-weight: 600; }
+.tag { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 999px; border: 1px solid var(--warm); color: var(--warm); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; vertical-align: 1px; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 0.9rem; color: var(--muted); margin: 14px 0 0; }
 .legend span { display: inline-flex; align-items: center; gap: 7px; }
 .dot { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
@@ -95,9 +96,9 @@ a { color: var(--accent); }
     <figure><video src="videos/dance-twirl.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
       <figcaption><b>dance-twirl</b>, AJ 54.2</figcaption></figure>
     <figure><video src="videos/bmx-trees.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
-      <figcaption><b>bmx-trees</b>, AJ 39.5, occlusion and reappearance</figcaption></figure>
+      <figcaption><span class="tag">Limitation</span><b>bmx-trees</b>, AJ 39.5: points occluded by the trees and reappearing</figcaption></figure>
     <figure><video src="videos/parkour.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
-      <figcaption><b>parkour</b>, AJ 12.4, the lowest-scoring DAVIS video</figcaption></figure>
+      <figcaption><span class="tag">Limitation</span><b>parkour</b>, AJ 12.4: occlusion and reappearance; the lowest-scoring DAVIS video</figcaption></figure>
   </div>
   <div class="legend">
     <span><i class="dot filled"></i>predicted visible</span>
@@ -105,7 +106,7 @@ a { color: var(--accent); }
     <span><i class="dot ring"></i>annotated position</span>
     <span>line: previous 12 frames</span>
   </div>
-  <p class="note" style="margin-top:12px">CogVideoX-2B with the paper's settings on TAP-Vid DAVIS, every evaluated frame. Ten of each video's 25 queries are drawn; the AJ scores all of them. The first three are the Figure 1 examples. The last two were chosen for occlusion and reappearance, which remain hard for this readout, not for success.</p>
+  <p class="note" style="margin-top:12px">CogVideoX-2B with the paper's settings on TAP-Vid DAVIS, every evaluated frame. Ten of each video's 25 queries are drawn; the AJ scores all of them. The first three are the Figure 1 examples. The last two show the main limitation of the readout (Section 6 of the paper): points that are occluded and then reappear are often lost, so we chose these videos to show failures, not successes.</p>
 </section>
 
 <h2>Abstract</h2>
