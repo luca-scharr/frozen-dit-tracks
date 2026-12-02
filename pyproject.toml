@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frozen-dit-tracks"
+version = "1.0.0"
+description = "Point tracks read from frozen video diffusion transformers"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Luca Scharr" }, { name = "Paolo Favaro" }]
+requires-python = ">=3.10"
+dependencies = ["torch", "diffusers>=0.40", "transformers", "accelerate", "huggingface_hub", "safetensors",
+                "sentencepiece", "numpy", "pillow", "mediapy", "imageio", "imageio-ffmpeg", "matplotlib"]
+
+[tool.setuptools]
+packages = ["frozen_dit_tracks"]
