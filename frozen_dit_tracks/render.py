@@ -54,8 +54,10 @@ def draw_video(path, frames: np.ndarray, tracks: np.ndarray, visible: np.ndarray
             label = f"{title}   frame {t}/{T - 1}" if title else f"frame {t}/{T - 1}"
             ax.text(0.015, 0.975, label, transform=ax.transAxes, va="top", ha="left", fontsize=7, color="white",
                     bbox=dict(boxstyle="round,pad=0.25", fc="black", alpha=0.45, lw=0))
-            ax.set_xlim(0, w)
-            ax.set_ylim(h, 0)
+            # imshow centres pixel i at i, so the image spans [-0.5, w - 0.5]; limits
+            # of (0, w) would leave a blank half-pixel strip on the right and bottom.
+            ax.set_xlim(-0.5, w - 0.5)
+            ax.set_ylim(h - 0.5, -0.5)
             fig.canvas.draw()
             writer.append_data(np.asarray(fig.canvas.buffer_rgba())[..., :3])
             plt.close(fig)
