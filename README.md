@@ -1,8 +1,13 @@
-# Reading Point Tracks from Frozen Video Diffusion Transformers
+<h1 align="center">Reading Point Tracks from Frozen Video Diffusion Transformers</h1>
 
-Luca Scharr and Paolo Favaro, University of Bern
+<p align="center">Luca Scharr and Paolo Favaro<br>University of Bern</p>
 
-Paper (arXiv, link follows) · [Project page with videos](https://luca-scharr.github.io/frozen-dit-tracks/)
+<p align="center">
+  <img src="https://img.shields.io/badge/arXiv-coming%20soon-lightgrey" alt="arXiv: coming soon">
+  <a href="https://luca-scharr.github.io/frozen-dit-tracks/"><img src="https://img.shields.io/badge/Project-Page-1f4e79" alt="Project page"></a>
+  <a href="https://github.com/luca-scharr/frozen-dit-tracks/releases/tag/v1.0"><img src="https://img.shields.io/badge/Predictions-v1.0-2e7d5b" alt="Predictions"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT licence"></a>
+</p>
 
 This repository contains the tracker from the paper and the code to reproduce its main results. The tracker reads point tracks from the attention of a frozen video diffusion transformer (CogVideoX, Wan2.1 or Cosmos-Predict2) without training a tracking network. It processes each query's anchor frame jointly with targets from across the whole video, weights attention heads by their peak matching score, samples the query's score map bilinearly, decodes the position with a 5×5 local mean around the maximum, and estimates visibility from the peak score and a cycle-consistency check. All settings were selected on 20 synthetic Kubric clips and are used unchanged on real video.
 
