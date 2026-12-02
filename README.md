@@ -2,7 +2,7 @@
 
 Luca Scharr and Paolo Favaro, University of Bern
 
-[Project page with videos](https://luca-scharr.github.io/frozen-dit-tracks/) · [Predictions](https://github.com/luca-scharr/frozen-dit-tracks/releases/tag/v1.0)
+Paper (arXiv, link follows) · [Project page with videos](https://luca-scharr.github.io/frozen-dit-tracks/)
 
 This repository contains the tracker from the paper and the code to reproduce its main results. The tracker reads point tracks from the attention of a frozen video diffusion transformer (CogVideoX, Wan2.1 or Cosmos-Predict2) without training a tracking network. It processes each query's anchor frame jointly with targets from across the whole video, weights attention heads by their peak matching score, samples the query's score map bilinearly, decodes the position with a 5×5 local mean around the maximum, and estimates visibility from the peak score and a cycle-consistency check. All settings were selected on 20 synthetic Kubric clips and are used unchanged on real video.
 
@@ -117,6 +117,12 @@ This repository covers the tracker, its settings and the evaluation behind the m
 }
 ```
 
-## Licence and acknowledgements
+## Acknowledgements
 
-The code is released under the MIT licence. `frozen_dit_tracks/tapvid_metrics.py` is copied from [tapnet](https://github.com/google-deepmind/tapnet) (Apache-2.0). The checkpoints, datasets and DAVIS videos keep their own licences. This work was supported by the Swiss National Science Foundation (SNSF), project 200304. Calculations were performed on UBELIX, the HPC cluster at the University of Bern.
+This work builds on open-source models, code and data, and we thank everyone who released them. We are grateful to the authors of [CogVideoX](https://github.com/zai-org/CogVideo), [Wan2.1](https://github.com/Wan-Video/Wan2.1) and [Cosmos-Predict2](https://github.com/nvidia-cosmos/cosmos-predict2) for releasing their models, to the [Hugging Face diffusers](https://github.com/huggingface/diffusers) team for the implementations we load them with, and to the authors of [TAP-Vid](https://github.com/google-deepmind/tapnet), [Kubric](https://github.com/google-research/kubric) and [DAVIS](https://davischallenge.org/) for their benchmarks and data. We also thank the authors of [DiffTrack](https://github.com/cvlab-kaist/DiffTrack), [HeFT](https://github.com/yuantianyu177/heft) and [CoTracker](https://github.com/facebookresearch/co-tracker) for releasing their code, which made the comparisons in the paper possible.
+
+This work was supported by the Swiss National Science Foundation (SNSF), project 200304. Calculations were performed on UBELIX, the HPC cluster at the University of Bern.
+
+## Licence
+
+The code is released under the MIT licence. `frozen_dit_tracks/tapvid_metrics.py` is copied from [tapnet](https://github.com/google-deepmind/tapnet) (Apache-2.0). The checkpoints, datasets and DAVIS videos keep their own licences.

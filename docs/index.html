@@ -81,7 +81,6 @@ a { color: var(--accent); }
   <nav class="links">
     <span id="paper-link">Paper (arXiv, coming soon)</span>
     <a href="https://github.com/luca-scharr/frozen-dit-tracks">Code</a>
-    <a href="https://github.com/luca-scharr/frozen-dit-tracks/releases/tag/v1.0">Predictions</a>
   </nav>
 </header>
 
@@ -138,7 +137,7 @@ a { color: var(--accent); }
 <h2>Code</h2>
 <pre><code>git clone https://github.com/luca-scharr/frozen-dit-tracks.git
 python scripts/track_video.py my_video.mp4 --grid 6 --out out/</code></pre>
-<p>The repository contains the tracker, the Kubric-selected settings for six checkpoints, the benchmark evaluation and the predictions behind every number above.</p>
+<p>The repository contains the tracker, the Kubric-selected settings for six checkpoints and the benchmark evaluation. The <a href="https://github.com/luca-scharr/frozen-dit-tracks/releases/tag/v1.0">released predictions</a> hold our tracks and visibility for every video behind the numbers above, so results can be checked and compared without a GPU.</p>
 
 <h2>Citation</h2>
 <pre><code>@misc{scharr2026reading,
@@ -148,6 +147,7 @@ python scripts/track_video.py my_video.mp4 --grid 6 --out out/</code></pre>
 }</code></pre>
 
 <footer>
+  <p>This work builds on open-source models, code and data, and we thank everyone who released them: the authors of <a href="https://github.com/zai-org/CogVideo">CogVideoX</a>, <a href="https://github.com/Wan-Video/Wan2.1">Wan2.1</a> and <a href="https://github.com/nvidia-cosmos/cosmos-predict2">Cosmos-Predict2</a> for their models, the <a href="https://github.com/huggingface/diffusers">diffusers</a> team, the authors of <a href="https://github.com/google-deepmind/tapnet">TAP-Vid</a>, <a href="https://github.com/google-research/kubric">Kubric</a> and <a href="https://davischallenge.org/">DAVIS</a> for their benchmarks and data, and the authors of <a href="https://github.com/cvlab-kaist/DiffTrack">DiffTrack</a>, <a href="https://github.com/yuantianyu177/heft">HeFT</a> and <a href="https://github.com/facebookresearch/co-tracker">CoTracker</a> for releasing the code that made our comparisons possible.</p>
   <p>This work was supported by the Swiss National Science Foundation (SNSF), project 200304. Calculations were performed on UBELIX, the HPC cluster at the University of Bern.</p>
   <p>Videos are from the DAVIS dataset, whose source videos are licensed under Creative Commons licences by their creators; annotations are from TAP-Vid (CC BY 4.0).</p>
 </footer>
