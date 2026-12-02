@@ -96,9 +96,9 @@ a { color: var(--accent); }
     <figure><video src="videos/dance-twirl.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
       <figcaption><b>dance-twirl</b>, AJ 54.2</figcaption></figure>
     <figure><video src="videos/bmx-trees.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
-      <figcaption><span class="tag">Limitation</span><b>bmx-trees</b>, AJ 39.5: points occluded by the trees and reappearing</figcaption></figure>
+      <figcaption><span class="tag">Limitation</span><b>bmx-trees</b>, AJ 39.5: repeated occlusion by the trees; some tracks stay on the rider, others make large excursions</figcaption></figure>
     <figure><video src="videos/parkour.mp4" autoplay loop muted playsinline controls preload="metadata"></video>
-      <figcaption><span class="tag">Limitation</span><b>parkour</b>, AJ 12.4: occlusion and reappearance; the lowest-scoring DAVIS video</figcaption></figure>
+      <figcaption><span class="tag">Limitation</span><b>parkour</b>, AJ 12.4: occlusion and large changes of pose and viewpoint; the lowest-scoring DAVIS video</figcaption></figure>
   </div>
   <div class="legend">
     <span><i class="dot filled"></i>predicted visible</span>
@@ -106,7 +106,7 @@ a { color: var(--accent); }
     <span><i class="dot ring"></i>annotated position</span>
     <span>line: previous 12 frames</span>
   </div>
-  <p class="note" style="margin-top:12px">CogVideoX-2B with the paper's settings on TAP-Vid DAVIS, every evaluated frame. Ten of each video's 25 queries are drawn; the AJ scores all of them. The first three are the Figure 1 examples. The last two show the main limitation of the readout (Section 6 of the paper): points that are occluded and then reappear are often lost, so we chose these videos to show failures, not successes.</p>
+  <p class="note" style="margin-top:12px">CogVideoX-2B with the paper's settings on TAP-Vid DAVIS, every evaluated frame. Ten of each video's 25 queries are drawn; the AJ scores all of them. The first three are the Figure 1 examples. The last two show where the readout fails (Appendix P of the paper): after repeated occlusion and reappearance, and under large changes of pose and viewpoint, tracks can make large errors. On DAVIS and Kinetics, accuracy is lower on the frames right after a point reappears (Appendix K). We chose these two videos to show failures, not successes.</p>
 </section>
 
 <h2>Abstract</h2>
