@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/arXiv-coming%20soon-lightgrey" alt="arXiv: coming soon">
-  <a href="https://luca-scharr.github.io/frozen-dit-tracks/"><img src="https://img.shields.io/badge/Project-Page-2563EB" alt="Project page"></a>
+  <a href="https://luca-scharr.github.io/frozen-dit-tracks/"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project page"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT licence"></a>
 </p>
 
