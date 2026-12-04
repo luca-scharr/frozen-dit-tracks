@@ -3,7 +3,7 @@
 <p align="center">Luca Scharr and Paolo Favaro<br>University of Bern</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-lightgrey" alt="arXiv: coming soon">
+  <a href="https://arxiv.org/abs/2612.05472"><img src="https://img.shields.io/badge/arXiv-2612.05472-b31b1b" alt="arXiv 2612.05472"></a>
   <a href="https://luca-scharr.github.io/frozen-dit-tracks/"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project page"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT licence"></a>
 </p>
@@ -115,9 +115,12 @@ This repository covers the tracker, its settings and the evaluation behind the m
 
 ```bibtex
 @misc{scharr2026reading,
-  title  = {Reading Point Tracks from Frozen Video Diffusion Transformers},
-  author = {Scharr, Luca and Favaro, Paolo},
-  year   = {2026}
+  title         = {Reading Point Tracks from Frozen Video Diffusion Transformers},
+  author        = {Scharr, Luca and Favaro, Paolo},
+  year          = {2026},
+  eprint        = {2612.05472},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
 }
 ```
 
